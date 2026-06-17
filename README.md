@@ -6,7 +6,7 @@ Ethereum use keccak256 to sign a transaction
 
 ## HSM vs KMS
 
-- **HSM (Hardware Secure Module)** do crypto operation, seperate crypto things from app
+- **HSM (Hardware Secure Module)** do crypto operation, separate crypto operations from the app
 - **KMS (Key Management System)** do key management, let app do crypto operation
 
 Ref: <https://blog.fornetix.com/hardware-security-modules-and-encryption-key-management#:~:text=HSM%20moves%20the%20crypto%20operations,perform%20their%20own%20crypto%20functions.>
@@ -193,7 +193,7 @@ Reference: <https://ethereum.stackexchange.com/questions/73192/using-aws-cloudhs
 ```bash
 ❯ node kms-app.js
 Generated Ethereum address: 0xbe49f9edf4dfef9ea2a0cc99fe31e93283cd9fdc
-s is in the wrong curve... filpping {
+s is in the wrong curve... flipping {
   r: '63507246550103913211799200121630693932435627961224814745340471185598666232031',
   s: '95327525057705487496968717802488474339607438014628402368244188282933859413181',
   tempSig: '8c67d3e72b2e95a80e502b67dac1fa1b18f938c43ebee448ee9d65269637d0dfd2c17796bd0ea64aea52b735371ca77125da70ee413c9bf39f7edcebb1456cbd',
@@ -206,7 +206,7 @@ Verify is equal: {
   ethAddr: '0xbe49f9edf4dfef9ea2a0cc99fe31e93283cd9fdc',
   recoveredEthAddr: '0xbe49f9edf4dfef9ea2a0cc99fe31e93283cd9fdc'
 }
-s is in the wrong curve... filpping {
+s is in the wrong curve... flipping {
   r: '19112615238544339651347136862071208009206489458210448392391828822873187967667',
   s: '60750984576188957845088467154219725679021207682388481191013544826661593769290',
   tempSig: '2a415b5bfc3d25802c069e482cd4089e6e9269d406db67d367edbbc528d262b3864fd6b880cf962af07647c5cf9b38ccc6b20a94176fbe8a11dd6e7686e9654a',
